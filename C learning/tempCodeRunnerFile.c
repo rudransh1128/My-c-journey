@@ -1,15 +1,9 @@
 #include <stdio.h>
+//this is preproccesor command
 int main(){
-    int a,c;
-    float b;
-    float final;
-    printf("input the principle amount:");
-    scanf("%d", &a);
-    printf("input the interest rate:");
-    scanf("%f", &b);
-    printf("input the time in years:");
-    scanf("%d", &c);
-    final=a+ a*b*c;
-    printf("%f" ,final);
+    float r;
+    r=5;
+    printf("the area is %f",3.14*r*r);
+
     return 0;
 }
